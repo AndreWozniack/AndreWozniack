@@ -13,23 +13,28 @@
 
 ## 🚀 Sobre Mim
 
-Desenvolvedor versátil, apaixonado por criar sistemas backend eficientes e aplicações iOS encantadoras. Atualmente, mergulhando fundo no universo do desenvolvimento web, arquiteturas serverless e explorando o potencial de blockchain. Estudante de Engenharia de Computação na PUCPR e orgulhoso membro do Apple Developer Academy. Vencedor por duas vezes do WWDC Swift Student Challenge (2023, 2024), reconhecido entre os 350 melhores do mundo. Sempre criando e construindo novos projetos — alguns podem chamar isso de espírito indie hacker. 😉
+Desenvolvedor versátil, apaixonado por criar sistemas backend eficientes e aplicações iOS. Atualmente, estudando arquiteturas serverless e explorando blockchain. Estudante de Engenharia de Computação na PUCPR e Alumni do programa Apple Developer Academy. Vencedor por duas vezes do WWDC Swift Student Challenge (2023, 2024), reconhecido entre os 350 melhores do mundo. Sempre criando e construindo novos projetos!
 
-- 🔭 Explorando novas possibilidades em desenvolvimento web com Next.js e PHP
-- 🌱 Aprendendo profundamente Rust para aplicações de alta performance e padrões avançados de Cloud Computing
-- 💡 Também fascinado pelo potencial das tecnologias blockchain
-- 🏆 Vencedor por duas vezes do WWDC Swift Student Challenge
-- 💼 Atualmente focado nos estudos e em projetos pessoais
 
 ## 📊 Minhas Estatísticas no GitHub
 
 <div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AndreWozniack&theme=vue-dark&hide_border=true" alt="AndreWozniack's Streak"/>
 <img src="https://github-readme-stats.vercel.app/api?username=AndreWozniack&theme=vue-dark&show_icons=true&hide_border=true&count_private=true" alt="AndreWozniack's Stats"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AndreWozniack&theme=vue-dark&hide=css,html,makefile&show_icons=true&hide_border=true&layout=compact" alt="AndreWozniack's Top Languages"/>
 </div>
 
 ## 💻 Tech Stack
+
+<details open >
+<summary><b>Desenvolvimento iOS</b></summary>
+<br>
+<div>
+<img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
+<img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI"/>
+<img src="https://img.shields.io/badge/UIKit-2396F3?style=for-the-badge&logo=swift&logoColor=white" alt="UIKit"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
+</div>
+</details>
 
 <details open>
 <summary><b>Backend & Cloud</b></summary>
@@ -48,16 +53,6 @@ Desenvolvedor versátil, apaixonado por criar sistemas backend eficientes e apli
 </div>
 </details>
 
-<details>
-<summary><b>Desenvolvimento iOS</b></summary>
-<br>
-<div>
-<img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
-<img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI"/>
-<img src="https://img.shields.io/badge/UIKit-2396F3?style=for-the-badge&logo=swift&logoColor=white" alt="UIKit"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
-</div>
-</details>
 
 <details>
 <summary><b>Dados & Outras Linguagens</b></summary>

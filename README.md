@@ -19,7 +19,7 @@ Desenvolvedor versátil, apaixonado por criar sistemas backend eficientes e apli
 ## 📊 Minhas Estatísticas no GitHub
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=AndreWozniack&theme=vue-dark&show_icons=true&hide_border=true&count_private=true" alt="AndreWozniack's Stats"/>
+<!-- <img src="https://github-readme-stats.vercel.app/api?username=AndreWozniack&theme=vue-dark&show_icons=true&hide_border=true&count_private=true" alt="AndreWozniack's Stats"/> -->
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AndreWozniack&theme=vue-dark&hide=css,html,makefile&show_icons=true&hide_border=true&layout=compact" alt="AndreWozniack's Top Languages"/>
 </div>
 

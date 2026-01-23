@@ -1,7 +1,7 @@
 
 <div align="center">
 <p>
-<img src="https://skillicons.dev/icons?i=rust,swift,java,spring,aws,nodejs,php,nextjs" alt="Main Tech Stack"/>
+<img src="https://skillicons.dev/icons?i=rust,swift,dotnet,csharp,java,spring,aws,nodejs,php,nextjs" alt="Main Tech Stack"/>
 </p>
 
 <img src="https://img.shields.io/badge/-Backend%20Developer-0a0a0a?style=for-the-badge" alt="Backend Developer"/>

@@ -4,9 +4,9 @@
 <img src="https://skillicons.dev/icons?i=dotnet,cs,swift,java,spring,rust,aws,nodejs,php" alt="Main Tech Stack"/>
 </p>
 
+<img src="https://img.shields.io/badge/-Volvo%20Group-0a0a0a?style=for-the-badge" alt="Volvo Group"/>
 <img src="https://img.shields.io/badge/-Backend%20Developer-0a0a0a?style=for-the-badge" alt="Backend Developer"/>
 <img src="https://img.shields.io/badge/-iOS%20Developer-0a0a0a?style=for-the-badge" alt="iOS Developer"/>
-<img src="https://img.shields.io/badge/-Indie%20Hacker-0a0a0a?style=for-the-badge" alt="Indie Hacker"/>
 <img src="https://img.shields.io/badge/-Computer%20Engineering-0a0a0a?style=for-the-badge" alt="Computer Engineering"/>
 <img src="https://img.shields.io/badge/-Apple%20Developer%20Academy-0a0a0a?style=for-the-badge&logo=apple&logoColor=white" alt="Apple Developer Academy"/>
 </div>

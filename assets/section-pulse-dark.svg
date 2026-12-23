@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="16" viewBox="0 0 860 16" role="img" aria-label="Section divider">
+  <defs>
+    <linearGradient id="pulse-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#10B981" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="rule-clip-dark">
+      <rect x="0" y="0" width="860" height="16"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes glide {
+      0% { transform: translateX(-160px); }
+      100% { transform: translateX(920px); }
+    }
+    .glide {
+      animation: glide 7s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <g clip-path="url(#rule-clip-dark)">
+    <line x1="0" y1="8" x2="860" y2="8" stroke="#263040" stroke-width="1"/>
+    <rect x="0" y="7" width="140" height="2" rx="1" fill="url(#pulse-grad-dark)" class="glide"/>
+    <polygon points="8,4 12,8 8,12 4,8" fill="#A78BFA"/>
+    <polygon points="430,4 434,8 430,12 426,8" fill="#38BDF8"/>
+    <polygon points="852,4 856,8 852,12 848,8" fill="#10B981"/>
+  </g>
+</svg>

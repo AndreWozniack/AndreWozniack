@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="176" viewBox="0 0 860 176" role="img" aria-label="AI-Augmented Engineering Workflow: Architecture and Specs to Custom MCP and Agents to Production Delivery">
+  <style>
+    .top-label {
+      font-family: 'JetBrains Mono', 'SF Mono', SFMono-Regular, ui-monospace, Menlo, Monaco, Consolas, monospace;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+    }
+    .node-title {
+      font-family: 'JetBrains Mono', 'SF Mono', SFMono-Regular, ui-monospace, Menlo, Monaco, Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+    .node-item {
+      font-family: 'JetBrains Mono', 'SF Mono', SFMono-Regular, ui-monospace, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+    }
+    @keyframes dataFlow {
+      from { stroke-dashoffset: 24; }
+      to { stroke-dashoffset: 0; }
+    }
+    .flow-line {
+      stroke-dasharray: 6 6;
+      animation: dataFlow 1.6s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; opacity: 1 !important; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="858" height="174" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="24" y="24" class="top-label" fill="#59636E">AI-AUGMENTED ENGINEERING WORKFLOW  //  SPEC → MCP GUARDRAILS → VERIFIED PRODUCTION</text>
+
+  <!-- Animated Flow Connectors -->
+  <line x1="268" y1="97" x2="300" y2="97" stroke="#0284C7" stroke-width="1.8" class="flow-line"/>
+  <polygon points="299,92 308,97 299,102" fill="#0284C7"/>
+
+  <line x1="552" y1="97" x2="584" y2="97" stroke="#059669" stroke-width="1.8" class="flow-line"/>
+  <polygon points="583,92 592,97 583,102" fill="#059669"/>
+
+  <rect x="24" y="38" width="244" height="118" rx="8" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <rect x="24" y="38" width="244" height="3" rx="1.5" fill="#6D28D9"/>
+  <rect x="38" y="50" width="216" height="22" rx="4" fill="#F3EEFF" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="48" y="65" class="node-title" fill="#6D28D9">01 // ARCHITECTURE &amp; SPECS</text>
+    <text x="40" y="94" class="node-item" fill="#1F2328">• C# / .NET 10 Minimal APIs</text>
+    <text x="40" y="114" class="node-item" fill="#1F2328">• Go + sqlc Multi-Tenant</text>
+    <text x="40" y="134" class="node-item" fill="#1F2328">• Explicit Domain Contracts</text>
+  <rect x="308" y="38" width="244" height="118" rx="8" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <rect x="308" y="38" width="244" height="3" rx="1.5" fill="#0284C7"/>
+  <rect x="322" y="50" width="216" height="22" rx="4" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1"/>
+  <text x="332" y="65" class="node-title" fill="#0284C7">02 // CUSTOM MCP &amp; AGENTS</text>
+    <text x="324" y="94" class="node-item" fill="#1F2328">• .NET &amp; Go MCP Servers</text>
+    <text x="324" y="114" class="node-item" fill="#1F2328">• AST Codemaps &amp; Schemas</text>
+    <text x="324" y="134" class="node-item" fill="#1F2328">• Multi-Agent Guard Hooks</text>
+  <rect x="592" y="38" width="244" height="118" rx="8" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <rect x="592" y="38" width="244" height="3" rx="1.5" fill="#059669"/>
+  <rect x="606" y="50" width="216" height="22" rx="4" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="616" y="65" class="node-title" fill="#059669">03 // PRODUCTION DELIVERY</text>
+    <text x="608" y="94" class="node-item" fill="#1F2328">• CI Import &amp; Drift Checks</text>
+    <text x="608" y="114" class="node-item" fill="#1F2328">• Live SaaS, Web &amp; Desktop</text>
+    <text x="608" y="134" class="node-item" fill="#1F2328">• iOS (App Attest / Swift)</text>
+</svg>
